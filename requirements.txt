@@ -1,0 +1,10 @@
+# Environment Variable Management
+python-dotenv
+
+# LangChain Core
+langchain
+langchain-core
+
+# MistralAI Integration
+langchain-mistralai
+mistralai
